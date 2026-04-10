@@ -12,7 +12,7 @@ WORKDIR /opt/backend
 ARG NODE_ENV=production
 ENV NODE_ENV ${NODE_ENV}
 
-RUN npm i npm@latest -g
+# RUN npm i npm@latest -g
 
 RUN chown node:node -R /opt
 USER node
