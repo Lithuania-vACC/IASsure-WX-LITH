@@ -1,5 +1,5 @@
-import configService from './config.service';
-import { WxConfig, WxRegion } from '@shared/types/config.types';
+import configService from './config.service.js';
+import { WxConfig, WxRegion } from '@shared/types/config.types.js';
 
 export function getRegions(): WxConfig['regions'] {
   return configService.getConfig().regions;

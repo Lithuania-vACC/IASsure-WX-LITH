@@ -5,9 +5,9 @@ import { MapContainer, TileLayer, LayersControl, LayerGroup, Popup, Marker } fro
 import { Button, Modal, Table } from 'react-bootstrap';
 
 import { useEffect, useState } from 'react';
-import wxService from './services/wx.service';
-import { WxRegion } from '@shared/types/config.types';
-import { WxData } from '../../shared/src/types/wx.types';
+import wxService from './services/wx.service.js';
+import { WxRegion } from '@shared/types/config.types.js';
+import { WxData } from '../../shared/src/types/wx.types.js';
 import { DivIcon } from 'leaflet';
 
 function App() {

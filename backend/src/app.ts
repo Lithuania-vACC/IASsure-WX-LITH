@@ -1,9 +1,9 @@
 import express, { NextFunction, Request, Response } from 'express';
 import nodesched from 'node-schedule';
 import morgan from 'morgan';
-import router from './router';
-import wxService from './services/wx.service';
-import appConfig from './config';
+import router from './router.js';
+import wxService from './services/wx.service.js';
+import appConfig from './config.js';
 
 const app = express();
 

@@ -1,5 +1,5 @@
 import express from 'express';
-import wxService from '../services/wx.service';
+import wxService from '../services/wx.service.js';
 
 export async function getRegionWx(req: express.Request, res: express.Response, next: express.NextFunction) {
   try {

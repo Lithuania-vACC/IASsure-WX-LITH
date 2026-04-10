@@ -1,5 +1,5 @@
-import { WxRegion } from '@shared/types/config.types';
-import { WxData } from '@shared/types/wx.types';
+import { WxRegion } from '@shared/types/config.types.js';
+import { WxData } from '@shared/types/wx.types.js';
 import axios from 'axios';
 
 async function getRegions(): Promise<WxRegion[]> {

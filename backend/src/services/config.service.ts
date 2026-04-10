@@ -1,5 +1,5 @@
 import fs from 'fs';
-import { WxConfig } from '@shared/types/config.types';
+import { WxConfig } from '@shared/types/config.types.js';
 
 
 export function getConfig(): WxConfig {

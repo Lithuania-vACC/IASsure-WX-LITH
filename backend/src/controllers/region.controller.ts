@@ -1,5 +1,5 @@
 import express from 'express';
-import regionsService from '../services/regions.service';
+import regionsService from '../services/regions.service.js';
 
 export async function getRegions(req: express.Request, res: express.Response, next: express.NextFunction) {
   try {

@@ -1,8 +1,8 @@
 import axios from 'axios';
-import regionsService from './regions.service';
+import regionsService from './regions.service.js';
 
-import { WxFix } from '@shared/types/config.types';
-import { WxFixData, WxData } from '@shared/types/wx.types';
+import { WxFix } from '@shared/types/config.types.js';
+import { WxFixData, WxData } from '@shared/types/wx.types.js';
 
 const cachedData: { [key: string]: WxData } = {};
 

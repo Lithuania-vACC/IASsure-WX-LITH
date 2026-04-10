@@ -1,7 +1,7 @@
 import { Request, Response, Router } from 'express';
 
-import regionController from './controllers/region.controller';
-import wxController from './controllers/wx.controller';
+import regionController from './controllers/region.controller.js';
+import wxController from './controllers/wx.controller.js';
 
 const router = Router();
 
