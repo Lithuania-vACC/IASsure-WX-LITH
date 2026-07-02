@@ -12,7 +12,7 @@ IASsure-WX is intended to be deployed as a Docker container :whale2:
 
 ## Configuration
 
-IASsure-WX can be configured using the `wx-config.json` file. It is documented in the schema definition file `wx-config.schema.json`. For now it contains test data from the original project, but in the future it will hold production data for the Vilnius FIR/UIR. If necessary, a different file can be mounted on top of it (`/opt/wx-config.json`). You may also make the necessary changes in a forked or cloned repository.
+IASsure-WX can be configured using the `wx-config.json` file. It is documented in the schema definition file `wx-config.schema.json`. In this repository, it holds production data for the Vilnius FIR/UIR. If necessary, a different file can be mounted on top of it (`/opt/wx-config.json`). You may also make the necessary changes in a forked or cloned repository.
 
 ## Environment Variables
 
@@ -39,8 +39,6 @@ Thanks go out to G. Csernak for creating and maintaining [EuroScope](https://www
 
 ## License
 
-Copyright (C) 2023-2025 dotFionn, MorpheusXAUT  
-Copyright (C) 2025 Lithuania vACC  
 This program is free software: you can redistribute it and/or modify it under the terms of the GNU Affero General Public License as published by the Free Software Foundation, version 3.
 
 This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Affero General Public License for more details.
