@@ -104,7 +104,7 @@ function App() {
 
       <MapContainer style={{ height: '100vh', width: '100vw' }} center={[55.2, 23.9]} zoom={7} scrollWheelZoom={true}>
         <TileLayer
-          url=`https://{s}.basemaps.cartocdn.com/dark_nolabels/{z}/{x}/{y}.png?key=${cartoKey}`
+          url={`https://{s}.basemaps.cartocdn.com/dark_nolabels/{z}/{x}/{y}.png?key=${cartoKey}`}
           attribution={[
             '<a href="http://www.openstreetmap.org/copyright" target="_blank">OpenStreetMap</a> contributors',
             '<a href="https://carto.com/attributions" target="_blank">CARTO</a>',
@@ -120,7 +120,7 @@ function App() {
         <LayersControl position='topright'>
           <LayersControl.Overlay checked name='Enable labels'>
             <TileLayer
-              url=`https://{s}.basemaps.cartocdn.com/dark_only_labels/{z}/{x}/{y}.png?key=${cartoKey}`
+              url={`https://{s}.basemaps.cartocdn.com/dark_only_labels/{z}/{x}/{y}.png?key=${cartoKey}`}
               subdomains={'abc'}
               maxZoom={20}
               minZoom={0}
