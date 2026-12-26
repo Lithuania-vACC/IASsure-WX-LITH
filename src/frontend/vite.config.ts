@@ -8,10 +8,6 @@ export default defineConfig({
   plugins: [react()],
   root: resolve(__dirname),
   build: {
-    lib: {
-      entry: resolve(__dirname, 'index.html'),
-      formats: ['es'],
-    },
     minify: true,
     outDir: resolve(__dirname, '..', '..', 'dist', 'frontend'),
     emptyOutDir: true,
@@ -25,8 +21,5 @@ export default defineConfig({
         // ws: true,
       },
     },
-  },
-  define: {
-    'process.env': `(${JSON.stringify(process.env)})`,
   },
 });
