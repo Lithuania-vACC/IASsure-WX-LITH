@@ -1,11 +1,11 @@
 # ################################################################
 # ###                        Base image                        ###
 # ################################################################
-FROM node:24-alpine as base
+FROM node:24-alpine AS base
 
 WORKDIR /opt
 
-ENV NODE_ENV production
+ENV NODE_ENV=production
 
 RUN apk update && \
     apk upgrade && \
@@ -24,14 +24,16 @@ USER node
 # ###                        build image                       ###
 # ################################################################
 
-FROM base as build
+FROM base AS build
 
-ENV NODE_ENV development
+ARG VITE_CARTO_KEY
+# to insert CARTO key: docker build --build-arg VITE_CARTO_KEY=[your_key] -t iassure-wx .
+ENV NODE_ENV=development
 
 COPY --chown=node:node . .
 
 RUN npm install && npm cache clean --force
-ENV PATH /opt/node_modules/.bin:$PATH
+ENV PATH=/opt/node_modules/.bin:$PATH
 
 RUN tsc -p ./tsconfig.node.json && \
     resolve-tspaths --out "dist" && \
@@ -41,7 +43,7 @@ RUN tsc -p ./tsconfig.node.json && \
 # ###                      modules image                       ###
 # ################################################################
 
-FROM base as modules
+FROM base AS modules
 
 RUN npm install && npm cache clean --force
 
@@ -56,4 +58,4 @@ COPY --from=modules --chown=node:node /opt/node_modules ./node_modules
 
 COPY --chown=node:node ./wx-config.* ./
 
-CMD node dist/backend/app.js
+CMD ["node", "dist/backend/app.js"]

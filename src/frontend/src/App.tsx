@@ -11,6 +11,7 @@ import wxService from './services/wx.service';
 import { WxRegion } from '@/shared/types/config.types';
 import { WxData } from '@/shared/types/wx.types';
 
+const cartoKey = import.meta.env.VITE_CARTO_KEY;
 
 function App() {
   const [showModal, setShowModal] = useState(false);
@@ -103,7 +104,7 @@ function App() {
 
       <MapContainer style={{ height: '100vh', width: '100vw' }} center={[50.033306, 8.570456]} zoom={7} scrollWheelZoom={true}>
         <TileLayer
-          url='https://{s}.basemaps.cartocdn.com/dark_nolabels/{z}/{x}/{y}.png'
+          url='https://{s}.basemaps.cartocdn.com/dark_nolabels/{z}/{x}/{y}.png?key=${cartoKey}`'
           attribution={[
             '<a href="http://www.openstreetmap.org/copyright" target="_blank">OpenStreetMap</a>',
             '<a href="https://carto.com/attributions" target="_blank">CARTO</a>',
@@ -118,7 +119,7 @@ function App() {
         <LayersControl position='topright'>
           <LayersControl.Overlay checked name='Enable labels'>
             <TileLayer
-              url='https://{s}.basemaps.cartocdn.com/dark_only_labels/{z}/{x}/{y}.png'
+              url='https://{s}.basemaps.cartocdn.com/dark_only_labels/{z}/{x}/{y}.png?key=${cartoKey}`'
               subdomains={'abc'}
               maxZoom={20}
               minZoom={0}
