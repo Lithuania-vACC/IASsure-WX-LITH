@@ -102,7 +102,7 @@ function App() {
         <Button variant='outline-secondary' type='button' onClick={getSetShowModal(true)}>↗ {selectedRegion && `(Selected: ${selectedRegion})`}</Button>
       </div>
 
-      <MapContainer style={{ height: '100vh', width: '100vw' }} center={[50.033306, 8.570456]} zoom={7} scrollWheelZoom={true}>
+      <MapContainer style={{ height: '100vh', width: '100vw' }} center={[55.2, 23.9]} zoom={7} scrollWheelZoom={true}>
         <TileLayer
           url='https://{s}.basemaps.cartocdn.com/dark_nolabels/{z}/{x}/{y}.png?key=${cartoKey}`'
           attribution={[
