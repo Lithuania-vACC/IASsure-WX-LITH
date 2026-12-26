@@ -104,11 +104,12 @@ function App() {
 
       <MapContainer style={{ height: '100vh', width: '100vw' }} center={[55.2, 23.9]} zoom={7} scrollWheelZoom={true}>
         <TileLayer
-          url='https://{s}.basemaps.cartocdn.com/dark_nolabels/{z}/{x}/{y}.png?key=${cartoKey}`'
+          url='https://{s}.basemaps.cartocdn.com/dark_nolabels/{z}/{x}/{y}.png?key=${cartoKey}'
           attribution={[
-            '<a href="http://www.openstreetmap.org/copyright" target="_blank">OpenStreetMap</a>',
+            '<a href="http://www.openstreetmap.org/copyright" target="_blank">OpenStreetMap</a> contributors',
             '<a href="https://carto.com/attributions" target="_blank">CARTO</a>',
             'Weather data by Open-Meteo.com (<a href="https://open-meteo.com" target="_blank">open-meteo.com</a>)',
+            '<a href="https://github.com/Lithuania-vACC/IASsure-WX-LITH" target=_blank">IASsure-WX-LITH</a>, forked from',
             '<a href="https://github.com/dotFionn/iassure-wx" target="_blank">IASsure-WX</a>: <a href="https://fsperath.de" target="_blank">Fionn Sperath</a> and <a href="https://github.com/dotFionn/iassure-wx/graphs/contributors" target="_blank">contributors</a>',
           ].map(str => `&copy; ${str}`).join(' | ')}
           subdomains={'abc'}
@@ -119,7 +120,7 @@ function App() {
         <LayersControl position='topright'>
           <LayersControl.Overlay checked name='Enable labels'>
             <TileLayer
-              url='https://{s}.basemaps.cartocdn.com/dark_only_labels/{z}/{x}/{y}.png?key=${cartoKey}`'
+              url='https://{s}.basemaps.cartocdn.com/dark_only_labels/{z}/{x}/{y}.png?key=${cartoKey}'
               subdomains={'abc'}
               maxZoom={20}
               minZoom={0}
